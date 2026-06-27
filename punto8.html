@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Punto 8</title>
+</head>
+
+<body>
+
+<h2>Descuento Papelería</h2>
+
+<script>
+
+// Pedir datos
+let producto = prompt("Ingrese el nombre del producto");
+let precio = prompt("Ingrese el precio del producto");
+let descuento = prompt("Ingrese el porcentaje de descuento");
+
+// Validar porcentaje
+if (descuento < 1 || descuento > 70) {
+
+    alert("Porcentaje no válido, debe estar entre 1% y 70%");
+
+} else {
+
+    // Calcular descuento
+    let valorDescuento = precio * descuento / 100;
+    let precioFinal = precio - valorDescuento;
+
+    // Operador ternario
+    let mensaje = descuento > 50 ? "¡Oferta especial!" : "Precio de temporada";
+
+    // Mostrar resultados
+    document.write("<h3>Resultado</h3>");
+    document.write("Producto: " + producto + "<br>");
+    document.write("Precio original: $" + precio + "<br>");
+    document.write("Descuento: $" + valorDescuento + "<br>");
+    document.write("Precio final: $" + precioFinal + "<br>");
+    document.write(mensaje);
+
+}
+
+</script>
+
+</body>
+</html>

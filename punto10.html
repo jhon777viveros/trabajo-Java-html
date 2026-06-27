@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Evaluación Inglés</title>
+</head>
+<body>
+
+<script>
+
+let nombre = prompt("Nombre del estudiante:");
+
+// arreglo de notas
+let notas = [];
+
+notas[0] = Number(prompt("Speaking:"));
+notas[1] = Number(prompt("Listening:"));
+notas[2] = Number(prompt("Reading:"));
+notas[3] = Number(prompt("Writing:"));
+
+// variables
+let suma = 0;
+let menor = notas[0];
+
+// for clásico
+for (let i = 0; i < 4; i++) {
+    suma = suma + notas[i];
+
+    if (notas[i] < menor) {
+        menor = notas[i];
+    }
+}
+
+// promedio
+let promedio = suma / 4;
+
+// nivel
+let nivel;
+
+if (promedio >= 90) {
+    nivel = "C2 — Maestría";
+} else if (promedio >= 75) {
+    nivel = "C1 — Avanzado";
+} else if (promedio >= 60) {
+    nivel = "B2 — Intermedio alto";
+} else if (promedio >= 45) {
+    nivel = "B1 — Intermedio";
+} else {
+    nivel = "A2 — Básico";
+}
+
+// salida
+document.write("Nombre: " + nombre + "<br><br>");
+
+document.write("Speaking: " + notas[0] + "<br>");
+document.write("Listening: " + notas[1] + "<br>");
+document.write("Reading: " + notas[2] + "<br>");
+document.write("Writing: " + notas[3] + "<br><br>");
+
+document.write("Nota más baja: " + menor + "<br>");
+document.write("Promedio: " + promedio + "<br>");
+document.write("Nivel: " + nivel);
+
+</script>
+
+</body>
+</html>
